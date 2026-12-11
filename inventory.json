@@ -1,7 +1,7 @@
 {
   "dealership": "Mercedes Benz North Vancouver",
-  "generated_at": "2026-12-10T18:04:58",
-  "vehicle_count": 2858,
+  "generated_at": "2026-12-11T01:03:15",
+  "vehicle_count": 2867,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6326,12 +6326,6 @@
     },
     {
       "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
-      "vin": "W1KAF4HB6TR338752",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/071317330b55.html",
-      "condition": "new"
-    },
-    {
-      "name": "C-Class 300 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KAF4HB7TR338386",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/f4ee2ede7d57.html",
       "condition": "new"
@@ -6943,17 +6937,15 @@
       "condition": "new"
     },
     {
-      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2026 Mercedes-Benz",
-      "vin": "W1KFJ4EBXTJ023959",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/4ff190cfec72.html",
-      "condition": "new",
-      "price": 79660.0,
-      "price_currency": "CAD"
+      "name": "C-Class 300 4M Sedan2027 Mercedes-Benz",
+      "vin": "W1KAF4HB2VR369838",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/691683136180.html",
+      "condition": "new"
     },
     {
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2026 Mercedes-Benz",
-      "vin": "W1KFJ4EB2TJ024362",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/ff26f74eeed4.html",
+      "vin": "W1KFJ4EBXTJ023959",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/4ff190cfec72.html",
       "condition": "new",
       "price": 79660.0,
       "price_currency": "CAD"
@@ -7059,6 +7051,12 @@
       "condition": "new"
     },
     {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DB7VJ089193",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/39193aef60e7.html",
+      "condition": "new"
+    },
+    {
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
       "vin": "W1KFJ4EB3VJ090275",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/661e914668d7.html",
@@ -7149,6 +7147,12 @@
       "condition": "new"
     },
     {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DB8VJ090613",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/896c7290dca7.html",
+      "condition": "new"
+    },
+    {
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
       "vin": "W1KFJ4EB3VJ088736",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/b041fcd4ba1e.html",
@@ -7167,9 +7171,27 @@
       "condition": "new"
     },
     {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB4VJ089684",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/c7b5dc79c1ab.html",
+      "condition": "new"
+    },
+    {
       "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
       "vin": "W1KFJ1DB3VJ090115",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2aaf9ba69b09.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB2VJ090218",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/5f3235aa1af0.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB0VJ089925",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2e3640565e3e.html",
       "condition": "new"
     },
     {
@@ -7194,6 +7216,18 @@
       "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
       "vin": "W1KFJ4EB5VJ089967",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/63f060247f16.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 250+ Sedan2027 Mercedes-Benz",
+      "vin": "W1KFJ1DB7VJ094782",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/fe0ac5a704d6.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA EV 350 4MATIC Sedan with EQ Tech2027 Mercedes-Benz",
+      "vin": "W1KFJ4EB1VJ074866",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/4beb9fd38484.html",
       "condition": "new"
     },
     {
@@ -7332,12 +7366,6 @@
       "name": "CLA 250 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1K5J4HB2TN607465",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/4e968c5557bc.html",
-      "condition": "new"
-    },
-    {
-      "name": "CLA 250 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1K5J4HB5TN596820",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/349191824e87.html",
       "condition": "new"
     },
     {
@@ -7558,6 +7586,12 @@
     },
     {
       "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GB1VJ052181",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/36b9a3c331d4.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
       "vin": "W1KNJ4GB3VJ051470",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/76c82a31a0ef.html",
       "condition": "new"
@@ -7566,6 +7600,12 @@
       "name": "CLA 220 Sedan2027 Mercedes-Benz",
       "vin": "W1KNJ4GB9VJ051750",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/b7f0505cc662.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLA 220 Sedan2027 Mercedes-Benz",
+      "vin": "W1KNJ4GB9VJ050548",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/bb0951d629f0.html",
       "condition": "new"
     },
     {
@@ -7686,6 +7726,12 @@
       "name": "CLE 300 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "W1KMJ4HB7TF134250",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/5408cdffbdca.html",
+      "condition": "new"
+    },
+    {
+      "name": "CLE 450 4MATIC Coupe2027 Mercedes-Benz",
+      "vin": "W1KMJ6BB6VF138961",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/79a09cca9fac.html",
       "condition": "new"
     },
     {
@@ -8068,6 +8114,12 @@
     },
     {
       "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KLF4HB4TA245171",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/4efe75873107.html",
+      "condition": "new"
+    },
+    {
+      "name": "E-Class 350 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF4HB9TA245926",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/0533059586ba.html",
       "condition": "new"
@@ -8205,6 +8257,12 @@
       "condition": "new"
     },
     {
+      "name": "E-Class 450 4MATIC2027 Mercedes-Benz",
+      "vin": "W1KLF6BB0VA329799",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/d52af943a771.html",
+      "condition": "new"
+    },
+    {
       "name": "E-Class 350 4MATIC2027 Mercedes-Benz",
       "vin": "W1KLF4HB3VA330103",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/538e1e79783e.html",
@@ -8314,12 +8372,6 @@
     },
     {
       "name": "EQB 300 4M SUV2025 Mercedes-Benz",
-      "vin": "W1N9M0KB9SN140458",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/919df985ddae.html",
-      "condition": "new"
-    },
-    {
-      "name": "EQB 300 4M SUV2025 Mercedes-Benz",
       "vin": "W1N9M0KB6SN145407",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/cd5673b88610.html",
       "condition": "new"
@@ -8404,6 +8456,12 @@
     },
     {
       "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
+      "vin": "W1Y4VCHY6ST214695",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/fa9fbd258c92.html",
+      "condition": "new"
+    },
+    {
+      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
       "vin": "W1Y4VCHY0ST217706",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/3dcb4fe42edd.html",
       "condition": "new"
@@ -8418,12 +8476,6 @@
       "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
       "vin": "W1Y4VCHY5ST214865",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/62ba1bd12cf3.html",
-      "condition": "new"
-    },
-    {
-      "name": "ESprinter 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
-      "vin": "W1Y4VCHY1ST215866",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/6142b40b3a89.html",
       "condition": "new"
     },
     {
@@ -8520,6 +8572,12 @@
       "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
       "vin": "W1NWH5AB7VX104217",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/f97d090d854c.html",
+      "condition": "new"
+    },
+    {
+      "name": "G-Class AMG 63 SUV2027 Mercedes-Benz",
+      "vin": "W1NWH5AB2VX102603",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/e978fcaeeaa9.html",
       "condition": "new"
     },
     {
@@ -8838,6 +8896,12 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB4TJ881695",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/ef655e968612.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB0TJ881838",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/1242f28fd3dc.html",
       "condition": "new"
     },
     {
@@ -9388,12 +9452,6 @@
     },
     {
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4N4HB0TJ883251",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/84b1aa7de742.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB3TJ869117",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2559fb938bcc.html",
       "condition": "new"
@@ -9444,6 +9502,12 @@
       "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB6TJ905592",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/6a5b3c3bf64f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLA 250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB5TJ904871",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/a04a7b83055f.html",
       "condition": "new"
     },
     {
@@ -10278,12 +10342,6 @@
       "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4M4HB9TW489303",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/49b8c7e86104.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLB 250 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "W1N4M4HB0TW489304",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/df068a75825e.html",
       "condition": "new"
     },
     {
@@ -11302,6 +11360,12 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB3TF640871",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/a2757db33c6e.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB5TF620234",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/fabec1687be3.html",
       "condition": "new"
@@ -11382,12 +11446,6 @@
       "name": "GLC 300 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1NKM4HB4TF520836",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/dd21b99bc41d.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLC 300 4MATIC Coupe2026 Mercedes-Benz",
-      "vin": "W1NKJ4HB3TF468480",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/82f68f1a384d.html",
       "condition": "new"
     },
     {
@@ -11872,8 +11930,14 @@
     },
     {
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "W1NKM4HB3VF658693",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/20ec846a5861.html",
+      "vin": "W1NKM4HB1VF658787",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2cf3cc55b42a.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1NKM4HB3VF651663",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/e9b4d0589028.html",
       "condition": "new"
     },
     {
@@ -12567,12 +12631,6 @@
       "condition": "new"
     },
     {
-      "name": "GLC 300 4MATIC Coupe2027 Mercedes-Benz",
-      "vin": "W1NKJ4HB9VF666371",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/ec86bb9aa18d.html",
-      "condition": "new"
-    },
-    {
       "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1N2M3CB7VF020562",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/14f17e2b4f7d.html",
@@ -12837,9 +12895,21 @@
       "condition": "new"
     },
     {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB8VF031571",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/fa574320f2df.html",
+      "condition": "new"
+    },
+    {
       "name": "GLC 350e 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM5GB8VF689039",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/a8990f51dc5f.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB3VF034152",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/016c59b5ce17.html",
       "condition": "new"
     },
     {
@@ -12930,6 +13000,12 @@
       "name": "GLC 300 4MATIC SUV2027 Mercedes-Benz",
       "vin": "W1NKM4HB1VF690347",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2eeba60247d7.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLC 400 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "W1N2M3CB5VF030331",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/f6008479921f.html",
       "condition": "new"
     },
     {
@@ -13080,6 +13156,12 @@
       "name": "GLE AMG 53 C4MATIC+  Coupe2025 Mercedes-Benz",
       "vin": "4JGFD6BB4SB488646",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/267a909e68a2.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE AMG 53 4MATIC+ Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD6BB8TB518748",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/d6503b7c6e36.html",
       "condition": "new"
     },
     {
@@ -13623,12 +13705,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE AMG 53 4MATIC+ SUV2026 Mercedes-Benz",
-      "vin": "4JGFB6BB9TB653906",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/521f62e192ed.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB8TB665317",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/d2d4f3acde99.html",
@@ -13734,12 +13810,6 @@
       "name": "GLE 450 4MATIC Coupe2026 Mercedes-Benz",
       "vin": "4JGFD5KB8TB678803",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/cef830feabf9.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 450 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB5KB4TB658960",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/b9b66db9003e.html",
       "condition": "new"
     },
     {
@@ -14224,12 +14294,6 @@
     },
     {
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
-      "vin": "4JGFB4FB7TB720663",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/cff4cbe907aa.html",
-      "condition": "new"
-    },
-    {
-      "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FE7TB678375",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/439e708991ec.html",
       "condition": "new"
@@ -14268,6 +14332,12 @@
       "name": "GLE 350 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB4FB6TB614625",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/b1536dcb77cd.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 450 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "4JGFD5KB3TB678935",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/b3b907a2afaa.html",
       "condition": "new"
     },
     {
@@ -14913,12 +14983,6 @@
       "condition": "new"
     },
     {
-      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
-      "vin": "4JGFB7AB1VB762807",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/d899b62a47d0.html",
-      "condition": "new"
-    },
-    {
       "name": "GLE 450 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB6FB3VB768076",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/c54fc9a65920.html",
@@ -15027,6 +15091,12 @@
       "condition": "new"
     },
     {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB7VB762438",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/6e46cd7d7231.html",
+      "condition": "new"
+    },
+    {
       "name": "GLE AMG 53e 4MATIC+ SUV2027 Mercedes-Benz",
       "vin": "4JGFB7DB5VB774356",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/a58060559c97.html",
@@ -15057,6 +15127,12 @@
       "condition": "new"
     },
     {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7AB8VB766370",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/f0f3bafe2b65.html",
+      "condition": "new"
+    },
+    {
       "name": "GLE AMG 53e 4MATIC+ SUV2027 Mercedes-Benz",
       "vin": "4JGFB7DB3VB774369",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2038d27987da.html",
@@ -15072,6 +15148,12 @@
       "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
       "vin": "4JGFB7AB6VB767582",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/b8a1a6ab83b9.html",
+      "condition": "new"
+    },
+    {
+      "name": "GLE 350 4MATIC SUV2027 Mercedes-Benz",
+      "vin": "4JGFB7ABXVB766418",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/49365b7cea89.html",
       "condition": "new"
     },
     {
@@ -15501,12 +15583,6 @@
       "condition": "new"
     },
     {
-      "name": "SL AMG 63 4MATIC+ Roadster2027 Mercedes-Benz",
-      "vin": "W1KVK8BB4VF029797",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/419581ff8450.html",
-      "condition": "new"
-    },
-    {
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2025 Mercedes-Benz",
       "vin": "W1Y4KCHY8ST219311",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/619ca7af35bd.html",
@@ -15801,6 +15877,12 @@
       "condition": "new"
     },
     {
+      "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
+      "vin": "W1Y4KBHY6TP888987",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/ce71e6fc8032.html",
+      "condition": "new"
+    },
+    {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY2TP875198",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/1bc145504e19.html",
@@ -15976,12 +16058,6 @@
     },
     {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY0TP904004",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/6fc41c887642.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY2TP903467",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/c84e62ca87b7.html",
       "condition": "new"
@@ -16146,12 +16222,6 @@
       "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KCHY8TP905729",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/0b111d73c689.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY5TP905715",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/2e2b088f2109.html",
       "condition": "new"
     },
     {
@@ -16630,12 +16700,6 @@
     },
     {
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KBHY7TP937629",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/83d15ba5bc53.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 144 Wheelbase High Roof RWD2026 Mercedes-Benz",
       "vin": "W1Z4NFHYXTP946903",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/65d8548f6517.html",
       "condition": "new"
@@ -16812,12 +16876,6 @@
       "name": "Sprinter 2500 144 Wheelbase Standard Roof RWD2026 Mercedes-Benz",
       "vin": "W1Y4KBHY6TP952591",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/09710b7bd7a0.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 2500 170 Wheelbase High Roof RWD2026 Mercedes-Benz",
-      "vin": "W1Y4KCHY1TP948115",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/de63606fda36.html",
       "condition": "new"
     },
     {
@@ -17208,12 +17266,6 @@
       "name": "Sprinter 2500 144 Wheelbase High Roof RWD2027 Mercedes-Benz",
       "vin": "W1Y4KBHY0VR018207",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/06cc2ec8a581.html",
-      "condition": "new"
-    },
-    {
-      "name": "Sprinter 3500XD 170 Wheelbase RWD2025 Mercedes-Benz",
-      "vin": "W1X8N33Y6SN328018",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-north-vancouver-mirror/new/ae991e6d064d.html",
       "condition": "new"
     },
     {
